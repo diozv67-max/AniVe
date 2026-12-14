@@ -1,0 +1,28 @@
+name: Publish OTA Release
+
+on:
+  push:
+    branches: [ota-stage]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish latest OTA release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(jq -r '.versionName' ota/version.json)
+          CODE=$(jq -r '.versionCode' ota/version.json)
+          gh release delete latest --yes || true
+          git push origin :refs/tags/latest || true
+          gh release create latest ota/* \
+            --target main \
+            --title "AniVex v${VER}" \
+            --notes "AniVex v${VER} (versionCode ${CODE})" \
+            --latest
+          git push origin --delete ota-stage || true
