@@ -1,0 +1,155 @@
+{
+ "_comment": "Источники серий. playlist — ID официального плейлиста YouTube; count — сколько серий показать; episodes — явный список (youtube = ID видео или url = прямая ссылка на MP4/HLS). anilibria — ID релиза на AniLibria, если автоматический поиск по mal.id не находит тайтл.",
+ "anime": {
+  "50265": {
+   "source": "Muse Asia",
+   "playlist": "PLwLSw1_eDZl1wGMYg5oB3uEns0CZNl6sI",
+   "count": 12,
+   "animevost": 2798
+  },
+  "16498": {
+   "source": "Muse Asia",
+   "playlist": "PLwLSw1_eDZl1Z2OaPWYl4DqhX9GkB-jkR",
+   "count": 25,
+   "animevost": 58
+  },
+  "29854": {
+   "source": "Muse Asia",
+   "playlist": "PLwLSw1_eDZl2zSNOBIPISqdjAL69vBOSk",
+   "count": 26
+  },
+  "39468": {
+   "source": "Muse Asia",
+   "playlist": "PLwLSw1_eDZl1M7sDB0qBDBKDKUJnHciM6",
+   "count": 14
+  },
+  "54112": {
+   "source": "Muse Asia",
+   "playlist": "PLwLSw1_eDZl0cJyc_zkaS2wgBge7kdPcF",
+   "count": 12
+  },
+  "11061": {
+   "anilibria": 10294
+  },
+  "1535": {
+   "animevost": 154
+  },
+  "5114": {
+   "animevost": 398
+  },
+  "30276": {
+   "animevost": 1468
+  },
+  "38000": {
+   "animevost": 2252
+  },
+  "31964": {
+   "animevost": 1658
+  },
+  "11757": {
+   "animevost": 125
+  },
+  "20": {
+   "animevost": 7
+  },
+  "40748": {
+   "animevost": 2497
+  },
+  "22319": {
+   "animevost": 857
+  },
+  "32281": {
+   "animevost": 1742
+  },
+  "9253": {
+   "animevost": 669
+  },
+  "33486": {
+   "animevost": 1857
+  },
+  "21": {
+   "animevost": 179
+  },
+  "28851": {
+   "animevost": 1895
+  },
+  "19815": {
+   "animevost": 784
+  },
+  "1575": {
+   "animevost": 506
+  },
+  "23273": {
+   "animevost": 994
+  },
+  "36456": {
+   "animevost": 1984
+  },
+  "4224": {
+   "animevost": 1044
+  },
+  "32182": {
+   "animevost": 1697
+  },
+  "20507": {
+   "animevost": 628
+  },
+  "31043": {
+   "animevost": 1580
+  },
+  "22199": {
+   "animevost": 855
+  },
+  "269": {
+   "animevost": 116
+  },
+  "24833": {
+   "animevost": 1141
+  },
+  "23755": {
+   "animevost": 996
+  },
+  "6547": {
+   "animevost": 429
+  },
+  "20583": {
+   "animevost": 769
+  },
+  "30831": {
+   "animevost": 1581
+  },
+  "37779": {
+   "animevost": 2193
+  },
+  "10620": {
+   "animevost": 168
+  },
+  "1": {
+   "animevost": 335
+  },
+  "30": {
+   "animevost": 449
+  },
+  "9919": {
+   "animevost": 147
+  },
+  "22535": {
+   "animevost": 987
+  },
+  "52991": {
+   "animevost": 3044
+  },
+  "52299": {
+   "animevost": 3131
+  },
+  "44511": {
+   "animevost": 2872
+  },
+  "57334": {
+   "animevost": 3236
+  },
+  "51009": {
+   "animevost": 3014
+  }
+ }
+}

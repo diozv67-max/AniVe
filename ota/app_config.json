@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "ota_base": "https://github.com/diozv67-max/AniVe/releases/download/latest",
+  "apk_url": "https://github.com/diozv67-max/AniVe/releases/download/latest/AniVex.apk",
+  "episodes_json_url": "https://github.com/diozv67-max/AniVe/releases/download/latest/episodes.json",
+  "version_json_url": "https://github.com/diozv67-max/AniVe/releases/download/latest/version.json",
+  "catalog_cdn_url": "https://github.com/diozv67-max/AniVe/releases/download/latest/catalog_full.json.gz",
+  "catalog_cdn_mirrors": [
+    "https://github.com/diozv67-max/AniVe/releases/download/latest/catalog_full.json.gz",
+    "https://cdn.jsdelivr.net/gh/diozv67-max/AniVe@main/ota/catalog_full.json.gz",
+    "https://anivex-655a15.gitlab.io/catalog_full.json.gz"
+  ],
+  "episodes_cdn_mirrors": [
+    "https://github.com/diozv67-max/AniVe/releases/download/latest/episodes.json",
+    "https://cdn.jsdelivr.net/gh/diozv67-max/AniVe@main/ota/episodes.json",
+    "https://anivex-655a15.gitlab.io/episodes.json"
+  ],
+  "shikimori_base": "https://shikimori.io",
+  "anilist_base": "https://graphql.anilist.co",
+  "kitsu_base": "https://kitsu.io/api/edge",
+  "jikan_base": "https://api.jikan.moe/v4",
+  "smotret_base": "https://smotret-anime.com/api",
+  "anilibria_base": "https://anilibria.top/api/v1",
+  "anilibria_mirrors": [
+    "https://anilibria.top/api/v1",
+    "https://aniliberty.top/api/v1"
+  ],
+  "animevost_base": "https://api.animevost.org",
+  "animevost_mirrors": [
+    "https://api.animevost.org",
+    "https://api.animetop.info"
+  ],
+  "trace_moe_base": "https://api.trace.moe",
+  "disabled_sources": [],
+  "min_version_code": 1
+}
